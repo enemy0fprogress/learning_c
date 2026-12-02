@@ -1,0 +1,20 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.out
+a.out
+*.d
+
+# Editors / tools
+.vscode/
+.idea/
+.cache/
+*.swp
+compile_commands.json
+
+# Debug / profiling
+*.dSYM/
+core
+vgcore.*
+*.log
