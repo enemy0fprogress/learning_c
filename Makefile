@@ -3,4 +3,4 @@ CC = gcc
 FLAGS = -Wall -Wextra -Werror
 
 build:
-		$(CC) $(FLAGS) $(SRC) -o main
+		$(CC) $(FLAGS) $(SRC) -o main.out
