@@ -1,6 +1,12 @@
-#include "ft_putchar.h"
+#include "functions.h"
 
 int main() {
-  ft_putchar('a');
+  //ft_putchar('a');
+  // ft_print_alphabet();
+  // ft_print_reverse_alphabet();
+  // ft_print_numbers();
+  // ft_is_negative(3);
+  // ft_is_negative(-100);
+  ft_print_comb();
   return 0;
 }
