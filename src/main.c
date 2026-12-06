@@ -7,6 +7,7 @@ int main() {
   // ft_print_numbers();
   // ft_is_negative(3);
   // ft_is_negative(-100);
-  ft_print_comb();
+  // ft_print_comb();
+  ft_print_comb2();
   return 0;
 }
