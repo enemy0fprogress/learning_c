@@ -9,6 +9,6 @@ int main() {
   // ft_is_negative(-100);
   // ft_print_comb();
   // ft_print_comb2();
-  ft_putnbr(38792);
+  // ft_putnbr(44043);
   return 0;
 }
