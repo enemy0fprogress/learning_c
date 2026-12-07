@@ -8,6 +8,7 @@ int main() {
   // ft_is_negative(3);
   // ft_is_negative(-100);
   // ft_print_comb();
-  ft_print_comb2();
+  // ft_print_comb2();
+  ft_putnbr(38792);
   return 0;
 }
