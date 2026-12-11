@@ -9,5 +9,10 @@ void ft_is_negative(int n);
 void ft_print_comb(void);
 void ft_print_comb2(void);
 void ft_putnbr(int nb);
+void ft_print_combn(int n);
+void ft_ft(int *nbr);
+void ft_ultimate_ft(int ********nbr);
+void ft_swap(int *a, int *b);
+void ft_div_mod(int a, int b, int *div, int *mod);
 
 #endif
