@@ -2,6 +2,12 @@
 #include <stdio.h>
 
 int main() {
+  // int a = 17;
+  // int result;
+  // int b = 5;
+  // int reminder;
+  char str[] = "Hello, world! ";
+  char *ptr = &str[0];
   //ft_putchar('a');
   // ft_print_alphabet();
   // ft_print_reverse_alphabet();
@@ -14,18 +20,19 @@ int main() {
   // ft_print_combn(4);
   // ft_ft(10);
   // ft_ultimate_ft(10);
-  int a = 17;
-  int result;
-  int b = 5;
-  int reminder;
+
 
   // printf("a is: %d\n", a);
   // printf("b is: %d\n", b);
   // ft_swap(ptr_a, ptr_b);
   // printf("a after swap is: %d\n", a);
   // printf("b after swap is: %d\n", b);
-  ft_div_mod(a, b, &result, &reminder);
-  printf("result is: %d\n", result);
-  printf("reminder is: %d\n", reminder);
+  // ft_div_mod(a, b, &result, &reminder);
+  // ft_ultimate_div_mod(&a, &b);
+  // printf("result is: %d\n", a);
+  // printf("reminder is: %d\n", b);
+  // ft_putstr(ptr);
+  int l = ft_strlen(ptr);
+  printf("Str length is: %d\n", l);
   return 0;
 }
