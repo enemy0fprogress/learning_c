@@ -19,5 +19,6 @@ void ft_putstr(char *str);
 int ft_strlen(char *str);
 void ft_rev_int_tab(int *tab, int size);
 void ft_sort_int_tab(int *tab, int size);
+char *ft_strcpy(char *dest, char *src);
 
 #endif
