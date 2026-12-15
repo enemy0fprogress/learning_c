@@ -39,7 +39,8 @@ int main() {
   // ft_putstr(ptr);
   // int l = ft_strlen(ptr);
   // printf("Str length is: %d\n", l);
-  ft_rev_int_tab(p, size);
+  // ft_rev_int_tab(p, size);
+  ft_sort_int_tab(p, size);
 
   for (int i = 0; i < size; i++)
   {
